@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Masuk · SIAKAD UNTAG Surabaya</title>
+<meta name="description" content="Masuk ke Sistem Informasi Akademik UNTAG Surabaya dengan NIM dan kata sandi.">
+<meta name="theme-color" content="#0B2447">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/Inter-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/Inter-Medium.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/Inter-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/Inter-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/data.js" defer></script>
+<script src="assets/js/app.js" defer></script>
+</head>
+<body data-page="masuk">
+<main class="login" id="view">
+  <div class="login__inner">
+    <div class="login__logo" aria-hidden="true">U</div>
+    <h1 class="login__title">SIAKAD</h1>
+    <p class="login__sub">Universitas 17 Agustus 1945 Surabaya</p>
+    <form id="login-form" novalidate>
+      <div id="login-alert"></div>
+      <div class="field">
+        <label class="field__label" for="nim">NIM</label>
+        <input class="input" id="nim" name="nim" inputmode="numeric" autocomplete="username" placeholder="Contoh: 2210511042" aria-describedby="nim-error">
+        <p class="field__error" id="nim-error"></p>
+      </div>
+      <div class="field">
+        <label class="field__label" for="sandi">Kata sandi</label>
+        <input class="input" id="sandi" name="sandi" type="password" autocomplete="current-password" placeholder="Kata sandi SIAKAD" aria-describedby="sandi-error">
+        <p class="field__error" id="sandi-error"></p>
+      </div>
+      <button class="btn btn--primary" id="btn-masuk" type="submit"><span>Masuk</span></button>
+    </form>
+    <p class="login__hint">Akun contoh untuk demo: NIM <strong>2210511042</strong>, kata sandi <strong>siakad123</strong></p>
+  </div>
+</main>
+</body>
+</html>
